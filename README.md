@@ -1,5 +1,3 @@
- <div align="center">
-
 # 👋 Hey, I'm Kartik Chaudhary
 
 ### Building • Learning • Solving • Contributing
@@ -10,22 +8,19 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/kartik-21-chaudhary)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/kartik-chaudhary-0125ba2a7)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/kartikkk__021/)
-
----
-
-<div align="right">
-  <img src="https://anime-counter.lulushu.workers.dev/@kartik-21-chaudhary?theme=l"
-       alt="Visitor Counter">
-</div>
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/kartikkk__021)
 
 </div>
 
 ---
 
+ <div align="center">
+
+<img src="https://anime-counter.lulushu.workers.dev/@luluwux?scale=1.1&theme=onepiece&length=7" alt="One Piece Visitor Counter" />
+
+---
 
 ## `$ whoami`
-
 
 ```java
 public class KartikChaudhary {
@@ -162,7 +157,6 @@ Building practical applications and exploring backend engineering.
 
 ---
 
-
 <div align="center">
 
 ### "First, solve the problem. Then, write the code."
@@ -170,5 +164,4 @@ Building practical applications and exploring backend engineering.
 **Thanks for visiting my profile!** ⭐
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:0066FF&height=100&section=footer" width="100%" />
-
 </div>
