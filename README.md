@@ -48,8 +48,7 @@ public class KartikChaudhary {
 
 - 🎓 Pursuing B.Tech in CSE (AI & Data Science) at GLA University.
 - ☕ Focused on Java and problem-solving.
-- 🧩 Solved 200+ problems on LeetCode.
-- 🏆 Selected for the GeeksforGeeks Campus Club.
+- 🧩 Solved 300+ problems on LeetCode.
 - 📈 Completed Unstop's 30-Day POTD Challenge.
 - 🌱 Exploring open-source contributions and GSoC 2027.
 - 🤖 Interested in AI/ML and backend engineering.
