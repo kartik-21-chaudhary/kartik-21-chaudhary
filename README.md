@@ -12,11 +12,20 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/kartik-chaudhary-0125ba2a7)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/kartikkk__021/)
 
+---
+
+<div align="right">
+  <img src="https://anime-counter.lulushu.workers.dev/@kartik-21-chaudhary?theme=l"
+       alt="Visitor Counter">
+</div>
+
 </div>
 
 ---
 
+
 ## `$ whoami`
+
 
 ```java
 public class KartikChaudhary {
@@ -152,6 +161,7 @@ Building practical applications and exploring backend engineering.
 - 💻 Building practical software projects.
 
 ---
+
 
 <div align="center">
 
